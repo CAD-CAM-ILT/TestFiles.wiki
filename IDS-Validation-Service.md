@@ -1,4 +1,4 @@
-## IDS Validation Service
+
 Will validate an IDS xml document against the IDS schema
 ***
 
