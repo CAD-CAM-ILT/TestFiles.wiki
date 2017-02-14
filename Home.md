@@ -15,6 +15,7 @@ Validate an IDS xml document against the IDS schema and return back warnings and
 | x-api-key     | nHv8vA52uiaDTBGzOtnMRV8fl0i27Vt1HdKA8Vs3 |
 
 
+
 ***Invalid Request Body***
 ```
 <ids:IDS IDSGUID="00000000-0000-0000-0000-000000000000" xmlns:ids="http://www.iso.org/2014/IDS/18618" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.iso.org/2014/IDS/18618">
@@ -34,6 +35,7 @@ Validate an IDS xml document against the IDS schema and return back warnings and
 ```
 
 ***
+
 
 ***Invalid Response Body***
 ```
