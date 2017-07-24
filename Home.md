@@ -18,7 +18,7 @@ Validate an IDS xml document against the IDS schema and return back warnings and
 
 ***Request Body*** (sample only)
 ```
-<ids:IDS IDSGUID="00000000-0000-0000-0000-000000000000" IDSVersion="2.0" xmlns:ids="http://www.iso.org/2014/IDS/18618" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.iso.org/2014/IDS/18618 https://s3.amazonaws.com/ids-file-catalog/IDS.XSD">
+<ids:IDS IDSGUID="00000000-0000-0000-0000-000000000000"  xmlns:ids="http://www.iso.org/2014/IDS/18618" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.iso.org/2014/IDS/18618 https://s3.amazonaws.com/ids-file-catalog/IDS.XSD">
 	<ids:IDSSource HostName="JSmith-PC" IPAddress="10.0.0.1" IPAddress6="2001:cdba::3257:9652" MACAddress="6C-F0-49-B9-A1-86" OperatorID="WORK\J.Smith" NetworkDomain="WORK.local" SystemName="IOS FastDesign Lab" SystemID="1.0.8832.1" SystemVersion="1.2.3"/>
 	<ids:Submission GUID="C007F347-0825-4C53-B61A-DDF7C190C33D" DateUTCSubmitted="2002-10-10T12:00:00-05:00" DateUTCReceived="2002-10-10T12:00:00-05:00">
 		<ids:Originator GUID="EF8B5391-931F-4433-954A-AA9FF5A21847" Name="New Originator" BusinessType="OTH"/>
